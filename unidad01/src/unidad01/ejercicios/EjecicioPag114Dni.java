@@ -33,6 +33,6 @@ public class EjecicioPag114Dni {
 			case 22 -> System.out.printf("Tu DNI es %d%s", dni , "E" );
 			default -> System.out.println("Error");
 
+		}
 	}
-
 }
